@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 544 320" width="544" height="320" role="img">
+<title>garden</title>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polyline class="route" points="192,256 160,256 160,288 128,288 128,256 64,256 64,224 96,224 96,192 64,192 64,160 32,160 32,64 96,64 96,96 128,96 128,64 160,64 160,32 256,32 256,64 288,64 288,32 320,32 320,96 416,96 416,64 416,256 480,256 480,288 512,288" fill="none" stroke="#f76707" stroke-width="9.6" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.85"/>
+<path class="walls" d="M16 16H528M48 48H144M176 48H240M464 48H528M176 80H208M272 80H304M464 80H496M80 112H144M208 112H336M368 112H400M432 112H528M48 144H80M176 144H208M240 144H304M16 176H48M112 176H176M208 176H240M272 176H304M368 176H400M496 176H528M48 208H80M112 208H144M304 208H336M432 208H464M80 240H208M272 240H304M336 240H368M464 240H528M80 272H112M240 272H272M368 272H400M496 272H528M16 304H528M16 16V304M48 80V112M48 208V240M48 272V304M80 80V176M112 48V80M112 144V176M144 80V144M144 240V272M176 112V144M176 208V240M208 144V208M208 240V304M240 48V144M240 240V272M272 16V48M272 144V208M304 48V112M304 240V304M336 16V80M336 144V272M368 48V80M368 144V208M400 16V80M400 112V144M400 240V272M432 16V80M432 144V240M464 144V176M464 272V304M496 208V240M528 16V304" stroke="#1f2933" stroke-width="2.67" stroke-linecap="square" fill="none"/>
+<g class="trap"><title>trap (0, 3)</title><path d="M120 24L136 40M136 24L120 40" stroke="#ae3ec9" stroke-width="3.84" stroke-linecap="round"/></g>
+<g class="gem"><title>gem (0, 9)</title><polygon points="320,22.4 329.6,32 320,41.6 310.4,32" fill="#1971c2"/></g>
+<g class="trap"><title>trap (0, 10)</title><path d="M344 24L360 40M360 24L344 40" stroke="#ae3ec9" stroke-width="3.84" stroke-linecap="round"/></g>
+<g class="trap"><title>trap (0, 15)</title><path d="M504 24L520 40M520 24L504 40" stroke="#ae3ec9" stroke-width="3.84" stroke-linecap="round"/></g>
+<g class="gem"><title>gem (1, 2)</title><polygon points="96,54.4 105.6,64 96,73.6 86.4,64" fill="#1971c2"/></g>
+<g class="gem"><title>gem (1, 12)</title><polygon points="416,54.4 425.6,64 416,73.6 406.4,64" fill="#1971c2"/></g>
+<g class="trap"><title>trap (1, 13)</title><path d="M440 56L456 72M456 56L440 72" stroke="#ae3ec9" stroke-width="3.84" stroke-linecap="round"/></g>
+<g class="gem"><title>gem (6, 2)</title><polygon points="96,214.4 105.6,224 96,233.6 86.4,224" fill="#1971c2"/></g>
+<g class="start"><title>start (7, 5)</title><circle cx="192" cy="256" r="9.6" fill="#2f9e44"/></g>
+<g class="trap"><title>trap (7, 9)</title><path d="M312 248L328 264M328 248L312 264" stroke="#ae3ec9" stroke-width="3.84" stroke-linecap="round"/></g>
+<g class="goal"><title>goal (8, 15)</title><rect x="503.04" y="279.04" width="17.92" height="17.92" rx="2.56" fill="#e03131"/></g>
+</svg>
